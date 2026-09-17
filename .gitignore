@@ -1,0 +1,4 @@
+# build output — run ./build-app.sh to regenerate
+Pixel Weather.app/
+build/
+.DS_Store
